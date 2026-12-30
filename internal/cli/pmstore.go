@@ -46,14 +46,6 @@ type pmCollege struct {
 	UC                         bool              `json:"uc"`
 }
 
-type pmSiteContent struct {
-	ID              string `json:"id"`
-	CollegeID       string `json:"collegeId"`
-	CollegeName     string `json:"collegeName"`
-	Year            int    `json:"year"`
-	ProgramMapTitle string `json:"programMapTitle"`
-}
-
 // pmProgramSummary is a program as listed inside a program-group (cluster).
 type pmProgramSummary struct {
 	MasterRecordID    string `json:"masterRecordId"`
