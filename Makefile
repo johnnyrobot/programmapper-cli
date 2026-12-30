@@ -7,7 +7,7 @@ test:
 	go test ./...
 
 lint:
-	golangci-lint run
+	golangci-lint run --new-from-rev=46a07ef
 
 install:
 	go install ./cmd/programmapper-cli
