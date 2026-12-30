@@ -6,6 +6,8 @@ Program Pathways Mapper publishes the official 'how to finish your degree' roadm
 
 ## Install
 
+This code was printed once by CLI Printing Press 4.25.0 and is now maintained by hand.
+
 ### Go install
 
 Requires Go 1.26.4 or newer:
